@@ -1,0 +1,61 @@
+ไฟล์ register.html
+
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>สมัครสมาชิก - ร้านขายอุปกรณ์ไอทีอย่างง่าย</title>
+</head>
+<body>
+
+    <header>
+        <h1>ร้าน IT Simple Shop</h1>
+        <nav>
+            <a href="index.html">หน้าแรก</a> |
+            <a href="products.html">สินค้าทั้งหมด</a> |
+            <a href="register.html">สมัครสมาชิก</a>
+            <a href="contact.html">ติดต่อเรา</a> |
+        </nav>
+        <hr>
+    </header>
+
+    <main>
+        <h2>สมัครสมาชิกใหม่</h2>
+        <p>กรุณากรอกข้อมูลด้านล่างเพื่อสร้างบัญชีผู้ใช้งาน</p>
+
+        <form action="#" method="post">
+            <p>
+                <label for="username">Username (เบอร์โทรศัพท์):</label><br>
+                <input type="tel" id="username" name="username" placeholder="เช่น 0812345678" pattern="[0-9]{10}" maxlength="10" required>
+            </p>
+
+            <p>
+                <label for="password">Password:</label><br>
+                <input type="password" id="password" name="password" minlength="6" required>
+            </p>
+
+            <p>
+                <label for="fullname">ชื่อ-สกุล:</label><br>
+                <input type="text" id="fullname" name="fullname" required>
+            </p>
+
+            <p>
+                <label for="address">ที่อยู่:</label><br>
+                <textarea id="address" name="address" rows="4" cols="40" required></textarea>
+            </p>
+
+            <p>
+                <button type="submit">สมัครสมาชิก</button>
+                <button type="reset">ล้างข้อมูล</button>
+            </p>
+        </form>
+    </main>
+
+    <footer>
+        <hr>
+        <p>&copy; 2026 ร้าน IT Simple Shop - ตัวอย่างการเรียนรู้ HTML</p>
+    </footer>
+
+</body>
+</html>
